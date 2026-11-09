@@ -13893,6 +13893,313 @@
        ]
       }
      ]
+    },
+    "test6": {
+     "id": "builtin_farmacia_test6",
+     "titleBg": "Тест 5 – Хигиена и физиология на труда",
+     "titleEn": "Test 5 – Occupational Hygiene and Physiology",
+     "questions": [
+      {
+       "text": "Какво изучава хигиената на труда?",
+       "options": [
+        "Взаимодействието между работещия човек, работната среда и трудовия процес",
+        "Само влиянието на химичните вещества върху организма",
+        "Само организацията на производствените процеси"
+       ],
+       "correct": 0,
+       "textEn": "What does occupational hygiene study?",
+       "optionsEn": [
+        "The interaction between the working person, the working environment and the work process",
+        "Only the effect of chemical substances on the body",
+        "Only the organization of production processes"
+       ]
+      },
+      {
+       "text": "Кое от изброените представлява професионална вредност?",
+       "options": [
+        "Фактор на работната среда или неправилната организация на труда, който може да увреди здравето",
+        "Заболяване, което се проявява само след пенсиониране",
+        "Временно физиологично състояние след физическо натоварване"
+       ],
+       "correct": 0,
+       "textEn": "Which of the following is an occupational hazard?",
+       "optionsEn": [
+        "A factor of the working environment or of poor work organization that can harm health",
+        "A disease that appears only after retirement",
+        "A temporary physiological state after physical exertion"
+       ]
+      },
+      {
+       "text": "Кое е основно условие едно заболяване да бъде признато за професионално?",
+       "options": [
+        "Да възникне независимо от условията на труд",
+        "Да е свързано с въздействието на професионални вредности и да е включено в нормативния списък",
+        "Да се прояви единствено по време на работния ден"
+       ],
+       "correct": 1,
+       "textEn": "What is a basic condition for a disease to be recognized as occupational?",
+       "optionsEn": [
+        "To arise regardless of working conditions",
+        "To be linked to exposure to occupational hazards and to be included in the official list",
+        "To appear only during the working day"
+       ]
+      },
+      {
+       "text": "Към вредностите, свързани с неправилната организация на трудовия процес, се отнася:",
+       "options": [
+        "Принудителната и еднообразна работна поза",
+        "Въздействието на йонизиращи лъчения",
+        "Наличието на микроорганизми във въздуха"
+       ],
+       "correct": 0,
+       "textEn": "Hazards related to poor organization of the work process include:",
+       "optionsEn": [
+        "A forced and monotonous working posture",
+        "Exposure to ionizing radiation",
+        "The presence of microorganisms in the air"
+       ]
+      },
+      {
+       "text": "Кое от изброените е физичен фактор на работната среда?",
+       "options": [
+        "Формалдехид",
+        "Шум",
+        "Антибиотици"
+       ],
+       "correct": 1,
+       "textEn": "Which of the following is a physical factor of the working environment?",
+       "optionsEn": [
+        "Formaldehyde",
+        "Noise",
+        "Antibiotics"
+       ]
+      },
+      {
+       "text": "Каква е основната цел на физиологията на труда?",
+       "options": [
+        "Увеличаване на продължителността на работния ден",
+        "Запазване и повишаване на работоспособността и профилактика на умората",
+        "Намаляване на квалификационните изисквания към работещите"
+       ],
+       "correct": 1,
+       "textEn": "What is the main goal of occupational physiology?",
+       "optionsEn": [
+        "Extending the length of the working day",
+        "Maintaining and increasing work capacity and preventing fatigue",
+        "Lowering the qualification requirements for workers"
+       ]
+      },
+      {
+       "text": "Кое характеризира статичната мускулна работа?",
+       "options": [
+        "Продължително поддържане на определена поза и мускулно напрежение",
+        "Непрекъснато редуване на мускулно съкращение и отпускане",
+        "Извършване на движения без мускулно натоварване"
+       ],
+       "correct": 0,
+       "textEn": "What characterizes static muscular work?",
+       "optionsEn": [
+        "Prolonged maintenance of a certain posture and muscle tension",
+        "Continuous alternation of muscle contraction and relaxation",
+        "Making movements without muscular load"
+       ]
+      },
+      {
+       "text": "Коя особеност е характерна за механизирания труд?",
+       "options": [
+        "Повишен енергоразход и значително натоварване на големите мускулни групи",
+        "Намалено мускулно натоварване и повишени изисквания към вниманието и координацията",
+        "Пълна липса на нервно-психическо натоварване"
+       ],
+       "correct": 1,
+       "textEn": "Which feature is typical of mechanized work?",
+       "optionsEn": [
+        "Increased energy expenditure and a heavy load on the large muscle groups",
+        "Reduced muscular load and increased demands on attention and coordination",
+        "A complete absence of neuropsychological load"
+       ]
+      },
+      {
+       "text": "Какво представлява работоспособността?",
+       "options": [
+        "Способността на организма да извършва продължителна работа с определен обем и качество",
+        "Субективното усещане за липса на умора",
+        "Способността на организма да извършва само физическа работа"
+       ],
+       "correct": 0,
+       "textEn": "What is work capacity?",
+       "optionsEn": [
+        "The body's ability to perform prolonged work of a given volume and quality",
+        "The subjective feeling of not being tired",
+        "The body's ability to perform only physical work"
+       ]
+      },
+      {
+       "text": "Коя фаза от кривата на работоспособността се характеризира с постепенно приспособяване към работата?",
+       "options": [
+        "Период на намаляваща работоспособност",
+        "Период на вработване",
+        "Период на преумора"
+       ],
+       "correct": 1,
+       "textEn": "Which phase of the work capacity curve is characterized by gradual adaptation to the work?",
+       "optionsEn": [
+        "The period of declining work capacity",
+        "The warm-up (adaptation) period",
+        "The period of overfatigue"
+       ]
+      },
+      {
+       "text": "Какво представлява умората?",
+       "options": [
+        "Физиологично, временно и обратимо намаляване на работоспособността",
+        "Необратимо увреждане на нервната система",
+        "Само субективно чувство без физиологични промени"
+       ],
+       "correct": 0,
+       "textEn": "What is fatigue?",
+       "optionsEn": [
+        "A physiological, temporary and reversible decrease in work capacity",
+        "Irreversible damage to the nervous system",
+        "Only a subjective feeling without physiological changes"
+       ]
+      },
+      {
+       "text": "Кое най-точно характеризира преумората?",
+       "options": [
+        "Краткотрайно намаляване на вниманието след работа",
+        "Натрупване на умора поради недостатъчно възстановяване",
+        "Нормално повишаване на работоспособността след почивка"
+       ],
+       "correct": 1,
+       "textEn": "What most accurately characterizes overfatigue?",
+       "optionsEn": [
+        "A short-term decrease in attention after work",
+        "Accumulation of fatigue due to insufficient recovery",
+        "A normal increase in work capacity after rest"
+       ]
+      },
+      {
+       "text": "Коя мярка е подходяща за профилактика на умората при фармацевтите?",
+       "options": [
+        "Удължаване на работното време без допълнителни почивки",
+        "Поддържане на продължителна неподвижна работна поза",
+        "Рационален режим на труд и почивка и ергономично работно място"
+       ],
+       "correct": 2,
+       "textEn": "Which measure is suitable for preventing fatigue in pharmacists?",
+       "optionsEn": [
+        "Extending working hours without additional breaks",
+        "Maintaining a prolonged motionless working posture",
+        "A rational work–rest regime and an ergonomic workplace"
+       ]
+      },
+      {
+       "text": "Коя характеристика е типична за трудовата дейност на фармацевта?",
+       "options": [
+        "Предимно умствен изпълнително-организационен труд със значително зрително и нервно напрежение",
+        "Предимно тежък физически труд с голям енергоразход",
+        "Изцяло автоматизиран труд без необходимост от концентрация"
+       ],
+       "correct": 0,
+       "textEn": "Which characteristic is typical of a pharmacist's work?",
+       "optionsEn": [
+        "Mainly mental executive-organizational work with considerable visual and nervous strain",
+        "Mainly heavy physical work with high energy expenditure",
+        "Fully automated work with no need for concentration"
+       ]
+      },
+      {
+       "text": "Кои показатели се използват при оценка на тежестта на труда на фармацевта?",
+       "options": [
+        "Само телесна маса и ръст",
+        "Обем и скорост на обработената информация, устойчивост на вниманието, пулс и артериално налягане",
+        "Само продължителност на трудовия стаж"
+       ],
+       "correct": 1,
+       "textEn": "Which indicators are used to assess the strain of a pharmacist's work?",
+       "optionsEn": [
+        "Only body weight and height",
+        "Volume and speed of processed information, stability of attention, pulse and blood pressure",
+        "Only length of service"
+       ]
+      },
+      {
+       "text": "Какви последици може да предизвика продължителната работа в седяща и нефизиологична поза?",
+       "options": [
+        "Намаляване на статичното мускулно натоварване",
+        "Подобряване на венозното кръвообращение",
+        "Мускулна умора, дискомфорт и застойни явления"
+       ],
+       "correct": 2,
+       "textEn": "What consequences can prolonged work in a seated, non-physiological posture cause?",
+       "optionsEn": [
+        "Reduced static muscular load",
+        "Improved venous circulation",
+        "Muscle fatigue, discomfort and congestion"
+       ]
+      },
+      {
+       "text": "Кой от изброените химични фактори може да се срещне в работната среда на фармацевта?",
+       "options": [
+        "Метанол",
+        "Ултравиолетово лъчение",
+        "Механични вибрации"
+       ],
+       "correct": 0,
+       "textEn": "Which of the following chemical factors may be found in a pharmacist's working environment?",
+       "optionsEn": [
+        "Methanol",
+        "Ultraviolet radiation",
+        "Mechanical vibration"
+       ]
+      },
+      {
+       "text": "Кои лекарствени вещества могат да действат като професионални алергени?",
+       "options": [
+        "Хинин и антибиотици",
+        "Натриев хлорид и глюкоза при обичайна употреба",
+        "Само витамини"
+       ],
+       "correct": 0,
+       "textEn": "Which medicinal substances can act as occupational allergens?",
+       "optionsEn": [
+        "Quinine and antibiotics",
+        "Sodium chloride and glucose in normal use",
+        "Only vitamins"
+       ]
+      },
+      {
+       "text": "Кое заболяване може да се развие вследствие на професионален контакт с алергизиращи лекарствени препарати?",
+       "options": [
+        "Професионална бронхиална астма",
+        "Остеопороза",
+        "Захарен диабет тип 1"
+       ],
+       "correct": 0,
+       "textEn": "Which disease can develop as a result of occupational contact with allergenic medicinal preparations?",
+       "optionsEn": [
+        "Occupational bronchial asthma",
+        "Osteoporosis",
+        "Type 1 diabetes mellitus"
+       ]
+      },
+      {
+       "text": "Кое от изброените е основна профилактична мярка срещу професионалните заболявания при фармацевтите?",
+       "options": [
+        "Пренебрегване на симптомите при контакт с лекарствени прахове",
+        "Спазване на изискванията за безопасност, използване на лични предпазни средства и ергономично работно място",
+        "Ограничаване на проветряването на работните помещения"
+       ],
+       "correct": 1,
+       "textEn": "Which of the following is a basic preventive measure against occupational diseases in pharmacists?",
+       "optionsEn": [
+        "Ignoring symptoms on contact with medicinal powders",
+        "Following safety requirements, using personal protective equipment and an ergonomic workplace",
+        "Limiting ventilation of the work rooms"
+       ]
+      }
+     ]
     }
    }
   },
