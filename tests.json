@@ -14507,6 +14507,313 @@
        ]
       }
      ]
+    },
+    "test8": {
+     "id": "builtin_farmacia_test8",
+     "titleBg": "Тест 7 – Хигиена на храненето",
+     "titleEn": "Test 7 – Nutrition Hygiene",
+     "questions": [
+      {
+       "text": "Какво представлява храненето?",
+       "options": [
+        "Приемане на храна",
+        "Оползотворяване на храната чрез храносмилане, абсорбция, транспорт, запасяване, метаболизъм и елиминация",
+        "Процесът на храносмилане"
+       ],
+       "correct": 1,
+       "textEn": "What is nutrition?",
+       "optionsEn": [
+        "Taking in food",
+        "Utilization of food through digestion, absorption, transport, storage, metabolism and elimination",
+        "The process of digestion"
+       ]
+      },
+      {
+       "text": "Коя е основната цел на здравословното хранене?",
+       "options": [
+        "Намаляване на телесното тегло",
+        "Поддържане на живота, растежа и правилното функциониране на организма",
+        "Увеличаване на приема на белтъци"
+       ],
+       "correct": 1,
+       "textEn": "What is the main goal of healthy eating?",
+       "optionsEn": [
+        "Reducing body weight",
+        "Sustaining life, growth and the proper functioning of the body",
+        "Increasing protein intake"
+       ]
+      },
+      {
+       "text": "Какво характеризира балансираното хранене?",
+       "options": [
+        "Оптимално съотношение на хранителните и биологично активните вещества",
+        "Прием само на растителни храни",
+        "Еднакво количество от всички хранителни вещества"
+       ],
+       "correct": 0,
+       "textEn": "What characterizes balanced nutrition?",
+       "optionsEn": [
+        "An optimal ratio of nutrients and biologically active substances",
+        "Eating only plant foods",
+        "An equal amount of all nutrients"
+       ]
+      },
+      {
+       "text": "Какво е препоръчителното съотношение на белтъци, мазнини и въглехидрати в грамове при възрастни?",
+       "options": [
+        "1 : 1 : 4",
+        "1 : 0,8 : 3,5",
+        "1 : 2 : 5"
+       ],
+       "correct": 1,
+       "textEn": "What is the recommended ratio of proteins, fats and carbohydrates in grams for adults?",
+       "optionsEn": [
+        "1 : 1 : 4",
+        "1 : 0.8 : 3.5",
+        "1 : 2 : 5"
+       ]
+      },
+      {
+       "text": "Какъв е препоръчителният енергиен дял на белтъците според Наредба № 1/2018 г.?",
+       "options": [
+        "10–20 Е%",
+        "20–35 Е%",
+        "45–60 Е%"
+       ],
+       "correct": 0,
+       "textEn": "What is the recommended energy share of proteins according to Ordinance No. 1/2018?",
+       "optionsEn": [
+        "10–20 E%",
+        "20–35 E%",
+        "45–60 E%"
+       ]
+      },
+      {
+       "text": "Какъв е препоръчителният интервал за общите мазнини?",
+       "options": [
+        "10–15 Е%",
+        "20–35 Е%",
+        "40–50 Е%"
+       ],
+       "correct": 1,
+       "textEn": "What is the recommended range for total fats?",
+       "optionsEn": [
+        "10–15 E%",
+        "20–35 E%",
+        "40–50 E%"
+       ]
+      },
+      {
+       "text": "Какъв е препоръчителният интервал за въглехидратите?",
+       "options": [
+        "20–35 Е%",
+        "30–40 Е%",
+        "45–60 Е%"
+       ],
+       "correct": 2,
+       "textEn": "What is the recommended range for carbohydrates?",
+       "optionsEn": [
+        "20–35 E%",
+        "30–40 E%",
+        "45–60 E%"
+       ]
+      },
+      {
+       "text": "До колко Е% трябва да бъде приемът на добавена захар?",
+       "options": [
+        "До 10 Е%",
+        "До 20 Е%",
+        "До 30 Е%"
+       ],
+       "correct": 0,
+       "textEn": "Up to how many E% should the intake of added sugar be?",
+       "optionsEn": [
+        "Up to 10 E%",
+        "Up to 20 E%",
+        "Up to 30 E%"
+       ]
+      },
+      {
+       "text": "Какъв е препоръчителният максимален дял на наситените мастни киселини?",
+       "options": [
+        "До 20 Е%",
+        "До 10 Е%",
+        "До 15 Е%"
+       ],
+       "correct": 1,
+       "textEn": "What is the recommended maximum share of saturated fatty acids?",
+       "optionsEn": [
+        "Up to 20 E%",
+        "Up to 10 E%",
+        "Up to 15 E%"
+       ]
+      },
+      {
+       "text": "Какъв е препоръчителният дневен прием на EPA и DHA общо?",
+       "options": [
+        "100 mg",
+        "250 mg",
+        "1000 mg"
+       ],
+       "correct": 1,
+       "textEn": "What is the recommended daily intake of EPA and DHA combined?",
+       "optionsEn": [
+        "100 mg",
+        "250 mg",
+        "1000 mg"
+       ]
+      },
+      {
+       "text": "Какво е препоръчителното количество хранителни влакнини на ден?",
+       "options": [
+        "10 g",
+        "15 g",
+        "25 g"
+       ],
+       "correct": 2,
+       "textEn": "What is the recommended amount of dietary fibre per day?",
+       "optionsEn": [
+        "10 g",
+        "15 g",
+        "25 g"
+       ]
+      },
+      {
+       "text": "Коя е оптималната кратност на хранителните приеми?",
+       "options": [
+        "Три хранения",
+        "Четири хранения",
+        "Пет хранения"
+       ],
+       "correct": 2,
+       "textEn": "What is the optimal number of meals per day?",
+       "optionsEn": [
+        "Three meals",
+        "Four meals",
+        "Five meals"
+       ]
+      },
+      {
+       "text": "Какъв процент от дневната енергия се препоръчва да осигурява обядът при петкратен прием?",
+       "options": [
+        "25%",
+        "35%",
+        "45%"
+       ],
+       "correct": 1,
+       "textEn": "With five meals a day, what percentage of daily energy should lunch provide?",
+       "optionsEn": [
+        "25%",
+        "35%",
+        "45%"
+       ]
+      },
+      {
+       "text": "Колко плодове и зеленчуци дневно се препоръчват?",
+       "options": [
+        "Над 400 g",
+        "200 g",
+        "100 g"
+       ],
+       "correct": 0,
+       "textEn": "How much fruit and vegetables are recommended per day?",
+       "optionsEn": [
+        "Over 400 g",
+        "200 g",
+        "100 g"
+       ]
+      },
+      {
+       "text": "Каква е препоръчителната честота на консумация на риба?",
+       "options": [
+        "Всеки ден",
+        "1–2 пъти седмично",
+        "Веднъж месечно"
+       ],
+       "correct": 1,
+       "textEn": "What is the recommended frequency of fish consumption?",
+       "optionsEn": [
+        "Every day",
+        "1–2 times a week",
+        "Once a month"
+       ]
+      },
+      {
+       "text": "Какво количество ядки дневно се препоръчва?",
+       "options": [
+        "10–15 g",
+        "30–50 g",
+        "100–150 g"
+       ],
+       "correct": 1,
+       "textEn": "What amount of nuts is recommended per day?",
+       "optionsEn": [
+        "10–15 g",
+        "30–50 g",
+        "100–150 g"
+       ]
+      },
+      {
+       "text": "Кои хранителни вещества имат предпазно действие при интоксикации с олово и живак?",
+       "options": [
+        "Съдържащите сяра аминокиселини",
+        "Простите захари",
+        "Наситените мастни киселини"
+       ],
+       "correct": 0,
+       "textEn": "Which nutrients have a protective effect in lead and mercury poisoning?",
+       "optionsEn": [
+        "Sulphur-containing amino acids",
+        "Simple sugars",
+        "Saturated fatty acids"
+       ]
+      },
+      {
+       "text": "Кои вещества подпомагат извеждането на олово и радиоактивни изотопи?",
+       "options": [
+        "Пектиновите вещества",
+        "Холестеролът",
+        "Триглицеридите"
+       ],
+       "correct": 0,
+       "textEn": "Which substances help eliminate lead and radioactive isotopes?",
+       "optionsEn": [
+        "Pectin substances",
+        "Cholesterol",
+        "Triglycerides"
+       ]
+      },
+      {
+       "text": "С кои храни се свързва алкализиращото действие?",
+       "options": [
+        "Зърнени храни",
+        "Мляко, млечни и растителни храни без зърнените",
+        "Всички животински храни"
+       ],
+       "correct": 1,
+       "textEn": "Which foods are associated with an alkalizing effect?",
+       "optionsEn": [
+        "Cereals",
+        "Milk, dairy products and plant foods other than cereals",
+        "All animal foods"
+       ]
+      },
+      {
+       "text": "С какво трябва да се съобразява диетичното хранене?",
+       "options": [
+        "С възрастта на пациента",
+        "С калорийния прием",
+        "С етиологията, патогенезата и взаимодействието между храни и лекарства"
+       ],
+       "correct": 2,
+       "textEn": "What must dietary (therapeutic) nutrition take into account?",
+       "optionsEn": [
+        "The patient's age",
+        "Calorie intake",
+        "The aetiology, pathogenesis and interactions between foods and drugs"
+       ]
+      }
+     ]
     }
    }
   },
