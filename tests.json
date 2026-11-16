@@ -14200,6 +14200,313 @@
        ]
       }
      ]
+    },
+    "test7": {
+     "id": "builtin_farmacia_test7",
+     "titleBg": "Тест 6 – Хигиена на труда в химико-фармацевтичното производство",
+     "titleEn": "Test 6 – Occupational Hygiene in Chemical-Pharmaceutical Production",
+     "questions": [
+      {
+       "text": "Кои фактори определят специфичните условия на труд в химико-фармацевтичното производство?",
+       "options": [
+        "Само физичните фактори на работната среда",
+        "Активни лекарствени съставки, други химични вещества и физични фактори",
+        "Само биологичните агенти"
+       ],
+       "correct": 1,
+       "textEn": "Which factors determine the specific working conditions in chemical-pharmaceutical production?",
+       "optionsEn": [
+        "Only physical factors of the working environment",
+        "Active pharmaceutical ingredients, other chemical substances and physical factors",
+        "Only biological agents"
+       ]
+      },
+      {
+       "text": "Какво е предназначението на хигиенно-защитната зона (ХЗЗ)?",
+       "options": [
+        "Да осигурява транспортен достъп до предприятието",
+        "Да ограничава въздействието на вредните производствени емисии върху околната среда и населението",
+        "Да осигурява площ за складиране на суровини"
+       ],
+       "correct": 1,
+       "textEn": "What is the purpose of the hygiene protection zone (HPZ)?",
+       "optionsEn": [
+        "To provide transport access to the plant",
+        "To limit the impact of harmful production emissions on the environment and the population",
+        "To provide space for storing raw materials"
+       ]
+      },
+      {
+       "text": "Каква хигиенно-защитна зона е посочена в лекцията за производство на синтетични лекарствени продукти и антибиотици?",
+       "options": [
+        "50 m",
+        "100 m",
+        "1000 m"
+       ],
+       "correct": 2,
+       "textEn": "What hygiene protection zone is given in the lecture for the production of synthetic medicinal products and antibiotics?",
+       "optionsEn": [
+        "50 m",
+        "100 m",
+        "1000 m"
+       ]
+      },
+      {
+       "text": "Кое е основно изискване към подовете и стените на производствените помещения?",
+       "options": [
+        "Да са покрити с материали, които не отделят вредности и позволяват лесно почистване",
+        "Да имат пореста повърхност за задържане на прах",
+        "Да са покрити с материали, които абсорбират химичните вещества"
+       ],
+       "correct": 0,
+       "textEn": "What is a basic requirement for the floors and walls of production rooms?",
+       "optionsEn": [
+        "To be covered with materials that do not release harmful substances and are easy to clean",
+        "To have a porous surface to retain dust",
+        "To be covered with materials that absorb chemical substances"
+       ]
+      },
+      {
+       "text": "Кое е основно изискване към организацията на работното място?",
+       "options": [
+        "Максимално ограничаване на свободното пространство",
+        "Достатъчна площ и кубатура за свободни движения и ергономична мебел",
+        "Непрекъсната работа без регламентирани почивки"
+       ],
+       "correct": 1,
+       "textEn": "What is a basic requirement for the organization of the workplace?",
+       "optionsEn": [
+        "Restricting free space as much as possible",
+        "Sufficient area and volume for free movement and ergonomic furniture",
+        "Continuous work without regulated breaks"
+       ]
+      },
+      {
+       "text": "Кой метод за почистване е подходящ за ограничаване на разпространението на производствен прах?",
+       "options": [
+        "Сухо метене с метла",
+        "Почистване със сгъстен въздух",
+        "Използване на промишлени прахосмукачки и влажно почистване"
+       ],
+       "correct": 2,
+       "textEn": "Which cleaning method is suitable for limiting the spread of production dust?",
+       "optionsEn": [
+        "Dry sweeping with a broom",
+        "Cleaning with compressed air",
+        "Using industrial vacuum cleaners and wet cleaning"
+       ]
+      },
+      {
+       "text": "Кое е основно технологично изискване за намаляване на химичната експозиция?",
+       "options": [
+        "Херметизация и автоматизация на производствените процеси",
+        "Увеличаване на ръчните операции",
+        "Отворено съхранение на химичните суровини"
+       ],
+       "correct": 0,
+       "textEn": "What is a basic technological requirement for reducing chemical exposure?",
+       "optionsEn": [
+        "Sealing (enclosure) and automation of production processes",
+        "Increasing manual operations",
+        "Open storage of chemical raw materials"
+       ]
+      },
+      {
+       "text": "Кое оборудване е основно за цеховете за химико-фармацевтичен синтез?",
+       "options": [
+        "Центрофуги за биологични проби",
+        "Многоцелеви реактори",
+        "Опаковъчни машини за ампули"
+       ],
+       "correct": 1,
+       "textEn": "Which equipment is essential in chemical-pharmaceutical synthesis workshops?",
+       "optionsEn": [
+        "Centrifuges for biological samples",
+        "Multipurpose reactors",
+        "Ampoule packaging machines"
+       ]
+      },
+      {
+       "text": "Кои са характерни вредни фактори при химико-фармацевтичния синтез?",
+       "options": [
+        "Само биологични агенти",
+        "Само йонизираща радиация",
+        "Химични вредности, прегряващ микроклимат, шум, вибрации и статично електричество"
+       ],
+       "correct": 2,
+       "textEn": "What are the typical harmful factors in chemical-pharmaceutical synthesis?",
+       "optionsEn": [
+        "Only biological agents",
+        "Only ionizing radiation",
+        "Chemical hazards, overheating microclimate, noise, vibration and static electricity"
+       ]
+      },
+      {
+       "text": "Кои органи и системи могат да бъдат увредени при хронично отравяне с химични вещества в синтетичното производство?",
+       "options": [
+        "Черният дроб, бъбреците и ендокринната система",
+        "Само зрителният анализатор",
+        "Само опорно-двигателният апарат"
+       ],
+       "correct": 0,
+       "textEn": "Which organs and systems can be damaged by chronic poisoning with chemical substances in synthetic production?",
+       "optionsEn": [
+        "The liver, kidneys and endocrine system",
+        "Only the visual analyser",
+        "Only the musculoskeletal system"
+       ]
+      },
+      {
+       "text": "Каква е основната суровинна база в галеновото производство?",
+       "options": [
+        "Само синтетични полимери",
+        "Растителни материали и животински тъкани",
+        "Само неорганични соли"
+       ],
+       "correct": 1,
+       "textEn": "What is the main raw material base in galenic production?",
+       "optionsEn": [
+        "Only synthetic polymers",
+        "Plant materials and animal tissues",
+        "Only inorganic salts"
+       ]
+      },
+      {
+       "text": "Коя операция е характерна за галеновото производство?",
+       "options": [
+        "Електролиза на метали",
+        "Радиоактивно облъчване на суровини",
+        "Екстракция с вода и органични разтворители"
+       ],
+       "correct": 2,
+       "textEn": "Which operation is typical of galenic production?",
+       "optionsEn": [
+        "Electrolysis of metals",
+        "Radioactive irradiation of raw materials",
+        "Extraction with water and organic solvents"
+       ]
+      },
+      {
+       "text": "Кой професионален здравен риск е характерен за галеновото производство?",
+       "options": [
+        "Контактни дерматити и алергични реакции от растителни материали",
+        "Професионална глухота като единствен риск",
+        "Лъчево увреждане"
+       ],
+       "correct": 0,
+       "textEn": "Which occupational health risk is typical of galenic production?",
+       "optionsEn": [
+        "Contact dermatitis and allergic reactions from plant materials",
+        "Occupational deafness as the only risk",
+        "Radiation injury"
+       ]
+      },
+      {
+       "text": "В коя фаза на производството на антибиотици се осъществява култивиране на чисти щамове?",
+       "options": [
+        "При опаковането",
+        "В първа и втора фаза, при стерилни лабораторни условия",
+        "При таблетирането"
+       ],
+       "correct": 1,
+       "textEn": "In which phase of antibiotic production are pure strains cultivated?",
+       "optionsEn": [
+        "During packaging",
+        "In the first and second phase, under sterile laboratory conditions",
+        "During tableting"
+       ]
+      },
+      {
+       "text": "Какви условия са необходими за протичане на ферментацията при производството на антибиотици?",
+       "options": [
+        "Анаеробни условия без разбъркване",
+        "Отворени съдове при стайна температура",
+        "Аеробни условия, стерилен въздух и постоянно размесване"
+       ],
+       "correct": 2,
+       "textEn": "What conditions are needed for fermentation in antibiotic production?",
+       "optionsEn": [
+        "Anaerobic conditions without stirring",
+        "Open vessels at room temperature",
+        "Aerobic conditions, sterile air and constant mixing"
+       ]
+      },
+      {
+       "text": "Кой е един от най-значимите професионални алергени при производството на антибиотици?",
+       "options": [
+        "Антибиотичният прах",
+        "Деминерализираната вода",
+        "Натриевият хлорид"
+       ],
+       "correct": 0,
+       "textEn": "Which is one of the most significant occupational allergens in antibiotic production?",
+       "optionsEn": [
+        "Antibiotic dust",
+        "Demineralized water",
+        "Sodium chloride"
+       ]
+      },
+      {
+       "text": "Кое заболяване е характерно за професионалната патология при производството на антибиотици?",
+       "options": [
+        "Силикоза",
+        "Бронхиална астма",
+        "Вибрационна болест като основен риск"
+       ],
+       "correct": 1,
+       "textEn": "Which disease is characteristic of occupational pathology in antibiotic production?",
+       "optionsEn": [
+        "Silicosis",
+        "Bronchial asthma",
+        "Vibration disease as the main risk"
+       ]
+      },
+      {
+       "text": "Коя профилактична мярка е особено важна при работа с антибиотичен прах?",
+       "options": [
+        "Използване само на памучно работно облекло",
+        "Проветряване чрез отваряне на врати",
+        "Използване на подходящи филтриращи средства за дихателна защита, ръкавици и защитно облекло"
+       ],
+       "correct": 2,
+       "textEn": "Which preventive measure is especially important when working with antibiotic dust?",
+       "optionsEn": [
+        "Using only cotton work clothing",
+        "Ventilating by opening doors",
+        "Using suitable filtering respiratory protection, gloves and protective clothing"
+       ]
+      },
+      {
+       "text": "Коя от изброените лекарствени форми задължително трябва да бъде стерилна?",
+       "options": [
+        "Очните разтвори",
+        "Сиропите за орална употреба",
+        "Тинктурите за външна употреба"
+       ],
+       "correct": 0,
+       "textEn": "Which of the following dosage forms must be sterile?",
+       "optionsEn": [
+        "Eye solutions",
+        "Syrups for oral use",
+        "Tinctures for external use"
+       ]
+      },
+      {
+       "text": "Кой е основен подход за профилактика на професионалния риск при производството на готови лекарствени форми?",
+       "options": [
+        "Увеличаване на ръчния контакт с лекарствения прах",
+        "Автоматизация и херметизация на процесите, шумоизолация и използване на ЛПС",
+        "Премахване на местната вентилация"
+       ],
+       "correct": 1,
+       "textEn": "What is a basic approach to preventing occupational risk in the production of finished dosage forms?",
+       "optionsEn": [
+        "Increasing manual contact with medicinal powder",
+        "Automation and enclosure of processes, noise insulation and use of PPE",
+        "Removing local exhaust ventilation"
+       ]
+      }
+     ]
     }
    }
   },
