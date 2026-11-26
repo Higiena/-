@@ -1579,6 +1579,313 @@
        ]
       }
      ]
+    },
+    "lichna": {
+     "id": "builtin_higiena_lichna",
+     "titleBg": "Тест – Лична хигиена и здравословен начин на живот",
+     "titleEn": "Test – Personal Hygiene and a Healthy Lifestyle",
+     "questions": [
+      {
+       "text": "Каква е основната цел на личната хигиена?",
+       "options": [
+        "Запазване и укрепване на личното здраве",
+        "Лечение единствено на инфекциозни заболявания",
+        "Ограничаване на физическата активност"
+       ],
+       "correct": 0,
+       "textEn": "What is the main goal of personal hygiene?",
+       "optionsEn": [
+        "Preserving and strengthening personal health",
+        "Treating only infectious diseases",
+        "Limiting physical activity"
+       ]
+      },
+      {
+       "text": "Кой фактор има най-голям относителен дял при определяне на здравето?",
+       "options": [
+        "Генетичните фактори – 20%",
+        "Начинът на живот – 50%",
+        "Здравните системи – 10%"
+       ],
+       "correct": 1,
+       "textEn": "Which factor has the largest relative share in determining health?",
+       "optionsEn": [
+        "Genetic factors – 20%",
+        "Lifestyle – 50%",
+        "Health systems – 10%"
+       ]
+      },
+      {
+       "text": "Кои са седемте златни правила за здравословен начин на живот?",
+       "options": [
+        "Редовен сън, здравословно хранене, закуска, нормално тегло, физическа активност и закаляване, отказ от цигари и наркотици, въздържане от алкохол и медикаменти",
+        "Само диета, прием на витамини и ежедневно спортуване",
+        "Продължителен сън, ограничаване на водата и избягване на движение"
+       ],
+       "correct": 0,
+       "textEn": "What are the seven golden rules for a healthy lifestyle?",
+       "optionsEn": [
+        "Regular sleep, healthy eating, breakfast, normal weight, physical activity and hardening, no smoking or drugs, abstaining from alcohol and medicines",
+        "Only diet, taking vitamins and daily sport",
+        "Long sleep, limiting water and avoiding movement"
+       ]
+      },
+      {
+       "text": "Какво е нормалното pH на човешката кожа?",
+       "options": [
+        "2,0–3,0",
+        "4,5–5,5",
+        "8,0–9,0"
+       ],
+       "correct": 1,
+       "textEn": "What is the normal pH of human skin?",
+       "optionsEn": [
+        "2.0–3.0",
+        "4.5–5.5",
+        "8.0–9.0"
+       ]
+      },
+      {
+       "text": "Какъв тип сапуни се препоръчват за ежедневна хигиена на кожата?",
+       "options": [
+        "Силно алкални сапуни с високо съдържание на свободна основа",
+        "Неутрални сапуни с минимално съдържание на свободна основа",
+        "Сапуни с възможно най-високо съдържание на абразивни вещества"
+       ],
+       "correct": 1,
+       "textEn": "What type of soap is recommended for daily skin hygiene?",
+       "optionsEn": [
+        "Strongly alkaline soaps with a high free alkali content",
+        "Neutral soaps with a minimal free alkali content",
+        "Soaps with the highest possible content of abrasives"
+       ]
+      },
+      {
+       "text": "Какъв е основният механизъм на действие на сапуните и повърхностноактивните вещества при почистване на кожата?",
+       "options": [
+        "Повишават повърхностното напрежение на водата",
+        "Намаляват повърхностното напрежение и улесняват отмиването на замърсителите",
+        "Запечатват кожата и възпрепятстват отмиването на мазнините"
+       ],
+       "correct": 1,
+       "textEn": "What is the main mechanism of action of soaps and surfactants in cleaning the skin?",
+       "optionsEn": [
+        "They increase the surface tension of water",
+        "They reduce surface tension and make it easier to wash off contaminants",
+        "They seal the skin and prevent fats from being washed off"
+       ]
+      },
+      {
+       "text": "Каква е една от основните хигиенни функции на кожата?",
+       "options": [
+        "Участие в терморегулацията и защитата на организма",
+        "Пълно предотвратяване на загубата на вода от организма",
+        "Осъществяване на основната газова обмяна на организма"
+       ],
+       "correct": 0,
+       "textEn": "What is one of the main hygienic functions of the skin?",
+       "optionsEn": [
+        "Taking part in thermoregulation and protecting the body",
+        "Completely preventing water loss from the body",
+        "Carrying out the body's main gas exchange"
+       ]
+      },
+      {
+       "text": "Кое е основно изискване към козметичните средства?",
+       "options": [
+        "Да имат алкално pH независимо от предназначението си",
+        "Да не увреждат здравето при спазване на инструкциите за употреба",
+        "Да съдържат задължително антимикробни вещества"
+       ],
+       "correct": 1,
+       "textEn": "What is a basic requirement for cosmetic products?",
+       "optionsEn": [
+        "To have an alkaline pH regardless of their purpose",
+        "Not to harm health when the instructions for use are followed",
+        "To necessarily contain antimicrobial substances"
+       ]
+      },
+      {
+       "text": "Кое е основно хигиенно изискване към облеклото?",
+       "options": [
+        "Да бъде плътно прилепнало към тялото във всички случаи",
+        "Да не затруднява движенията, дишането и кръвообращението",
+        "Да не пропуска въздух"
+       ],
+       "correct": 1,
+       "textEn": "What is a basic hygienic requirement for clothing?",
+       "optionsEn": [
+        "To fit tightly to the body in all cases",
+        "Not to restrict movement, breathing and blood circulation",
+        "Not to let any air through"
+       ]
+      },
+      {
+       "text": "Кое свойство на тъканите представлява способността им да поглъщат водни пари от въздуха и поддрешното пространство?",
+       "options": [
+        "Хигроскопичност",
+        "Водоемкост",
+        "Топлопроводимост"
+       ],
+       "correct": 0,
+       "textEn": "Which property of fabrics is their ability to absorb water vapour from the air and the space under the clothing?",
+       "optionsEn": [
+        "Hygroscopicity",
+        "Water-holding capacity",
+        "Thermal conductivity"
+       ]
+      },
+      {
+       "text": "Кои тъкани са подходящи за бельо поради добрата си хигроскопичност?",
+       "options": [
+        "Тъкани с висока хигроскопичност",
+        "Тъкани с минимална хигроскопичност",
+        "Само непропускливи синтетични тъкани"
+       ],
+       "correct": 0,
+       "textEn": "Which fabrics are suitable for underwear because of their good hygroscopicity?",
+       "optionsEn": [
+        "Fabrics with high hygroscopicity",
+        "Fabrics with minimal hygroscopicity",
+        "Only impermeable synthetic fabrics"
+       ]
+      },
+      {
+       "text": "Какъв цвят облекло е най-подходящ през лятото с оглед ограничаване на поглъщането на слънчевата радиация?",
+       "options": [
+        "Тъмно",
+        "Светло",
+        "Цветът няма никакво значение"
+       ],
+       "correct": 1,
+       "textEn": "Which colour of clothing is most suitable in summer to limit absorption of solar radiation?",
+       "optionsEn": [
+        "Dark",
+        "Light",
+        "Colour does not matter at all"
+       ]
+      },
+      {
+       "text": "Каква е препоръчителната височина на тока на обувките?",
+       "options": [
+        "2–3 см",
+        "6–8 см",
+        "10–12 см"
+       ],
+       "correct": 0,
+       "textEn": "What is the recommended heel height of shoes?",
+       "optionsEn": [
+        "2–3 cm",
+        "6–8 cm",
+        "10–12 cm"
+       ]
+      },
+      {
+       "text": "Какво може да причини продължителното носене на тесни и неудобни обувки?",
+       "options": [
+        "Подобряване на кръвообращението в стъпалото",
+        "Деформация на стъпалото и затруднено кръвообращение",
+        "Повишаване на въздухопроводимостта на кожата"
+       ],
+       "correct": 1,
+       "textEn": "What can prolonged wearing of tight and uncomfortable shoes cause?",
+       "optionsEn": [
+        "Improved blood circulation in the foot",
+        "Foot deformity and impaired blood circulation",
+        "Increased air permeability of the skin"
+       ]
+      },
+      {
+       "text": "Как се определя физическата активност?",
+       "options": [
+        "Всяко телесно движение, произведено от скелетните мускули, което изисква разход на енергия",
+        "Само системните занимания с професионален спорт",
+        "Само физическите упражнения на работното място"
+       ],
+       "correct": 0,
+       "textEn": "How is physical activity defined?",
+       "optionsEn": [
+        "Any bodily movement produced by skeletal muscles that requires energy expenditure",
+        "Only regular professional sport",
+        "Only physical exercise at the workplace"
+       ]
+      },
+      {
+       "text": "Каква минимална продължителност на аеробната физическа активност с умерена интензивност седмично е подходяща за възрастни?",
+       "options": [
+        "30–60 минути",
+        "150–300 минути",
+        "500–600 минути"
+       ],
+       "correct": 1,
+       "textEn": "What minimum weekly duration of moderate-intensity aerobic physical activity is appropriate for adults?",
+       "optionsEn": [
+        "30–60 minutes",
+        "150–300 minutes",
+        "500–600 minutes"
+       ]
+      },
+      {
+       "text": "Кои са основните принципи на закаляването?",
+       "options": [
+        "Постепенност и системност",
+        "Рязко увеличаване на натоварването и прекъсване на процедурите",
+        "Прилагане само при ниски температури"
+       ],
+       "correct": 0,
+       "textEn": "What are the main principles of hardening (cold conditioning)?",
+       "optionsEn": [
+        "Gradualness and regularity",
+        "A sharp increase in load and interrupting the procedures",
+        "Applying it only at low temperatures"
+       ]
+      },
+      {
+       "text": "При каква температура започват въздушните бани?",
+       "options": [
+        "5–10 °C",
+        "18–20 °C",
+        "30–35 °C"
+       ],
+       "correct": 1,
+       "textEn": "At what temperature do air baths begin?",
+       "optionsEn": [
+        "5–10 °C",
+        "18–20 °C",
+        "30–35 °C"
+       ]
+      },
+      {
+       "text": "При каква температура започва обливането с вода при закаляване?",
+       "options": [
+        "10–15 °C",
+        "18–20 °C",
+        "28–32 °C"
+       ],
+       "correct": 2,
+       "textEn": "At what temperature does pouring water over the body begin in hardening?",
+       "optionsEn": [
+        "10–15 °C",
+        "18–20 °C",
+        "28–32 °C"
+       ]
+      },
+      {
+       "text": "Кога се препоръчва провеждането на слънчеви бани?",
+       "options": [
+        "В часовете с най-силно слънцегреене",
+        "В сутрешните часове между 8 и 11 часа, с постепенно увеличаване на експозицията",
+        "Само след 18 часа, без значение от сезона"
+       ],
+       "correct": 1,
+       "textEn": "When are sunbaths recommended?",
+       "optionsEn": [
+        "During the hours of strongest sunshine",
+        "In the morning between 8 and 11 a.m., with gradually increasing exposure",
+        "Only after 6 p.m., regardless of the season"
+       ]
+      }
+     ]
     }
    }
   },
