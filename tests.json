@@ -24123,6 +24123,319 @@
      ]
     }
    }
+  },
+  "okoz4br": {
+   "nameBg": "ОКОЗ – 4 курс – Браншова хигиена",
+   "nameEn": "OKOZ – Year 4 – Occupational (Sector) Hygiene",
+   "tests": {
+    "test1": {
+     "id": "builtin_okoz4br_test1",
+     "titleBg": "Тест 1 – Профилактика на професионалните заболявания. Законодателство и организация на здравето и безопасността при работа",
+     "titleEn": "Test 1 – Prevention of Occupational Diseases. Legislation and Organization of Health and Safety at Work",
+     "questions": [
+      {
+       "text": "Какво представлява професионалното заболяване?",
+       "options": [
+        "Заболяване, причинно свързано с фактори и условия на работната среда или трудовия процес",
+        "Заболяване, което възниква само в детска възраст",
+        "Заболяване, което няма връзка с трудовата дейност"
+       ],
+       "correct": 0,
+       "textEn": "What is an occupational disease?",
+       "optionsEn": [
+        "A disease causally related to factors and conditions of the working environment or work process",
+        "A disease that occurs only in childhood",
+        "A disease unrelated to work activity"
+       ]
+      },
+      {
+       "text": "Каква е основната цел на първичната профилактика?",
+       "options": [
+        "Лечение на вече възникнало заболяване",
+        "Предотвратяване възникването на заболяването",
+        "Ограничаване на последствията от заболяването"
+       ],
+       "correct": 1,
+       "textEn": "What is the main goal of primary prevention?",
+       "optionsEn": [
+        "Treating a disease that has already developed",
+        "Preventing the disease from occurring",
+        "Limiting the consequences of the disease"
+       ]
+      },
+      {
+       "text": "Коя профилактика има за цел ранното откриване на здравни нарушения?",
+       "options": [
+        "Първична",
+        "Третична",
+        "Вторична"
+       ],
+       "correct": 2,
+       "textEn": "Which prevention aims at early detection of health disorders?",
+       "optionsEn": [
+        "Primary",
+        "Tertiary",
+        "Secondary"
+       ]
+      },
+      {
+       "text": "Коя от изброените мерки е пример за техническа профилактика?",
+       "options": [
+        "Локална аспирация",
+        "Ротация на работните места",
+        "Удължаване на почивките"
+       ],
+       "correct": 0,
+       "textEn": "Which of the following measures is an example of technical prevention?",
+       "optionsEn": [
+        "Local exhaust ventilation",
+        "Job rotation",
+        "Extending breaks"
+       ]
+      },
+      {
+       "text": "Каква е правилната йерархия на профилактичните мерки?",
+       "options": [
+        "Лични предпазни средства → организационни мерки → елиминиране на опасността",
+        "Елиминиране → замяна → колективни мерки → организационни мерки → лични предпазни средства",
+        "Обучение → лични предпазни средства → елиминиране"
+       ],
+       "correct": 1,
+       "textEn": "What is the correct hierarchy of preventive measures?",
+       "optionsEn": [
+        "Personal protective equipment → organizational measures → elimination of the hazard",
+        "Elimination → substitution → collective measures → organizational measures → personal protective equipment",
+        "Training → personal protective equipment → elimination"
+       ]
+      },
+      {
+       "text": "Каква е основната функция на локалната аспирация?",
+       "options": [
+        "Да отстранява замърсителя непосредствено при мястото на образуване",
+        "Да повишава температурата в помещението",
+        "Да намалява продължителността на работната смяна"
+       ],
+       "correct": 0,
+       "textEn": "What is the main function of local exhaust ventilation?",
+       "optionsEn": [
+        "To remove the contaminant right where it is generated",
+        "To raise the temperature in the room",
+        "To shorten the work shift"
+       ]
+      },
+      {
+       "text": "Какво представлява ротацията на дейностите?",
+       "options": [
+        "Постоянно извършване на една и съща дейност",
+        "Смяна на работното място само веднъж годишно",
+        "Редуване на различни дейности с цел намаляване на натоварването и експозицията"
+       ],
+       "correct": 2,
+       "textEn": "What is job (task) rotation?",
+       "optionsEn": [
+        "Constantly performing the same activity",
+        "Changing the workplace only once a year",
+        "Alternating different activities to reduce load and exposure"
+       ]
+      },
+      {
+       "text": "Кога се провежда предварителният медицински преглед?",
+       "options": [
+        "След прекратяване на трудовата дейност",
+        "Преди започване на работа, когато е предвидено",
+        "Само при възникване на професионално заболяване"
+       ],
+       "correct": 1,
+       "textEn": "When is the pre-employment medical examination carried out?",
+       "optionsEn": [
+        "After work activity has ended",
+        "Before starting work, where required",
+        "Only when an occupational disease arises"
+       ]
+      },
+      {
+       "text": "Каква е основната цел на периодичните медицински прегледи?",
+       "options": [
+        "Ранно установяване на здравни нарушения и проследяване на здравето",
+        "Определяне на размера на трудовото възнаграждение",
+        "Проверка на професионалната квалификация"
+       ],
+       "correct": 0,
+       "textEn": "What is the main goal of periodic medical examinations?",
+       "optionsEn": [
+        "Early detection of health disorders and monitoring of health",
+        "Determining the amount of pay",
+        "Checking professional qualifications"
+       ]
+      },
+      {
+       "text": "Към кое ниво на профилактика се отнася рехабилитацията?",
+       "options": [
+        "Първична",
+        "Вторична",
+        "Третична"
+       ],
+       "correct": 2,
+       "textEn": "Which level of prevention does rehabilitation belong to?",
+       "optionsEn": [
+        "Primary",
+        "Secondary",
+        "Tertiary"
+       ]
+      },
+      {
+       "text": "Какво представлява трудоустрояването?",
+       "options": [
+        "Прекратяване на трудовия договор",
+        "Промяна на условията или характера на труда при медицински основания",
+        "Задължително пенсиониране на работника"
+       ],
+       "correct": 1,
+       "textEn": "What is job reassignment on medical grounds (trudoustroyavane)?",
+       "optionsEn": [
+        "Termination of the employment contract",
+        "Changing the conditions or nature of work on medical grounds",
+        "Compulsory retirement of the worker"
+       ]
+      },
+      {
+       "text": "Какво място заемат личните предпазни средства в йерархията на профилактичните мерки?",
+       "options": [
+        "Последна бариера между работещия и опасния фактор",
+        "Първа и единствена мярка за защита",
+        "Заместител на оценката на риска"
+       ],
+       "correct": 0,
+       "textEn": "What place does personal protective equipment hold in the hierarchy of preventive measures?",
+       "optionsEn": [
+        "The last barrier between the worker and the hazardous factor",
+        "The first and only protective measure",
+        "A substitute for risk assessment"
+       ]
+      },
+      {
+       "text": "Коя от изброените групи включва биологични рискови фактори?",
+       "options": [
+        "Шум, вибрации и осветление",
+        "Бактерии, вируси и гъби",
+        "Прах, газове и пари"
+       ],
+       "correct": 1,
+       "textEn": "Which of the following groups includes biological risk factors?",
+       "optionsEn": [
+        "Noise, vibration and lighting",
+        "Bacteria, viruses and fungi",
+        "Dust, gases and vapours"
+       ]
+      },
+      {
+       "text": "Кой нормативен акт определя основната рамка за здравословни и безопасни условия на труд в България?",
+       "options": [
+        "Законът за здравословни и безопасни условия на труд",
+        "Законът за движение по пътищата",
+        "Законът за защита на потребителите"
+       ],
+       "correct": 0,
+       "textEn": "Which legal act sets the basic framework for healthy and safe working conditions in Bulgaria?",
+       "optionsEn": [
+        "The Health and Safety at Work Act",
+        "The Road Traffic Act",
+        "The Consumer Protection Act"
+       ]
+      },
+      {
+       "text": "Каква е основната роля на службите по трудова медицина?",
+       "options": [
+        "Да определят трудовите възнаграждения",
+        "Да организират производствения процес",
+        "Да подпомагат оценката на риска и наблюдението на здравето на работещите"
+       ],
+       "correct": 2,
+       "textEn": "What is the main role of occupational health services?",
+       "optionsEn": [
+        "To set pay levels",
+        "To organize the production process",
+        "To support risk assessment and monitoring of workers' health"
+       ]
+      },
+      {
+       "text": "Кой носи основната отговорност за осигуряване на здравословни и безопасни условия на труд?",
+       "options": [
+        "Работодателят",
+        "Само работещият",
+        "Пациентът"
+       ],
+       "correct": 0,
+       "textEn": "Who bears the main responsibility for ensuring healthy and safe working conditions?",
+       "optionsEn": [
+        "The employer",
+        "Only the worker",
+        "The patient"
+       ]
+      },
+      {
+       "text": "Коя институция осъществява контрол върху спазването на трудовото законодателство и изискванията за безопасност и здраве при работа?",
+       "options": [
+        "Световната здравна организация",
+        "Изпълнителна агенция „Главна инспекция по труда“",
+        "Международната трудова организация"
+       ],
+       "correct": 1,
+       "textEn": "Which institution monitors compliance with labour legislation and safety and health at work requirements?",
+       "optionsEn": [
+        "The World Health Organization",
+        "The General Labour Inspectorate Executive Agency",
+        "The International Labour Organization"
+       ]
+      },
+      {
+       "text": "Каква е основната разлика между трудова злополука и професионално заболяване?",
+       "options": [
+        "Трудовата злополука обикновено е внезапно увреждане, а професионалното заболяване често се развива постепенно",
+        "Няма разлика между тях",
+        "Професионалното заболяване винаги настъпва внезапно"
+       ],
+       "correct": 0,
+       "textEn": "What is the main difference between an occupational accident and an occupational disease?",
+       "optionsEn": [
+        "An occupational accident is usually a sudden injury, while an occupational disease often develops gradually",
+        "There is no difference between them",
+        "An occupational disease always occurs suddenly"
+       ]
+      },
+      {
+       "text": "Какво трябва да включва професионалната анамнеза?",
+       "options": [
+        "Само името на работодателя",
+        "Само продължителността на работния ден",
+        "Професия, длъжност, вредни фактори, продължителност на експозицията и използвани защитни средства"
+       ],
+       "correct": 2,
+       "textEn": "What should the occupational history include?",
+       "optionsEn": [
+        "Only the employer's name",
+        "Only the length of the working day",
+        "Occupation, job title, harmful factors, duration of exposure and protective equipment used"
+       ]
+      },
+      {
+       "text": "Коя е основната последователност при профилактиката на професионалните заболявания?",
+       "options": [
+        "Лечение → трудоустрояване → оценка на риска",
+        "Оценка на риска → отстраняване на фактора → техническа и организационна защита → лични предпазни средства → медицински надзор",
+        "Лични предпазни средства → лечение → оценка на риска"
+       ],
+       "correct": 1,
+       "textEn": "What is the basic sequence in the prevention of occupational diseases?",
+       "optionsEn": [
+        "Treatment → job reassignment → risk assessment",
+        "Risk assessment → removal of the factor → technical and organizational protection → personal protective equipment → medical surveillance",
+        "Personal protective equipment → treatment → risk assessment"
+       ]
+      }
+     ]
+    }
+   }
   }
  }
 }
